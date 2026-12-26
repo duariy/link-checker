@@ -2,6 +2,8 @@
 
 A Chrome extension that finds risky links on the page you are viewing and explains, in plain words, why each one looks wrong.
 
+<img src="demo.gif" width="400" alt="Opening the extension on the test page. It lists 9 of 15 links to watch out for, each with the reasons it was flagged.">
+
 ## What it looks for
 
 | Warning sign | Example |
