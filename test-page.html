@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Test page: safe and risky links</title>
+<style>body{max-width:560px;margin:40px auto;padding:0 20px;font:16px/1.6 system-ui,sans-serif}</style>
+</head>
+<body>
+<h1>Test page</h1>
+<p>Open the extension here. It should warn about all 9 links in the first list and none in the second. Clicking is turned off on this page, because some of these addresses could be real scams.</p>
+<h2>Should be flagged</h2>
+<ul>
+<li><a href="https://paypa1.com/">Update your payment</a></li>
+<li><a href="http://192.0.2.10/login">Sign in</a></li>
+<li><a href="https://example.net/">www.paypal.com</a></li>
+<li><a href="https://google.com@example.net/">Google Docs</a></li>
+<li><a href="https://paypal.com.example.net/">PayPal support</a></li>
+<li><a href="https://netflixx.com/">Watch now</a></li>
+<li><a href="https://amazon-refunds.example/">Get your refund</a></li>
+<li><a href="https://bit.ly/example">See the photo</a></li>
+<li><a href="https://аpple.com/">Apple ID</a> (the first letter is not an English “a”)</li>
+</ul>
+<h2>Should not be flagged</h2>
+<ul>
+<li><a href="https://www.paypal.com/signin">PayPal</a></li>
+<li><a href="https://docs.google.com/">google.com</a></li>
+<li><a href="https://www.amazon.co.uk/">Amazon UK</a></li>
+<li><a href="https://nodejs.org/">Node.js</a></li>
+<li><a href="https://www.ualberta.ca/">University of Alberta</a></li>
+<li><a href="mailto:someone@example.com">Email</a></li>
+</ul>
+<script>document.addEventListener('click', e => { if (e.target.closest('a')) e.preventDefault(); });</script>
+</body>
+</html>

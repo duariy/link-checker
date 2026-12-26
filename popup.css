@@ -1,0 +1,11 @@
+body { width: 340px; margin: 0; padding: 16px; box-sizing: border-box; background: #fffdf7; color: #33241c; font: 14px/1.45 system-ui, sans-serif; }
+h1 { margin: 0; font: 600 22px/1.2 Didot, Georgia, serif; }
+#summary { margin: 4px 0 12px; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.link { padding: 12px; background: #f8e39a; }
+.link.high { background: #f5c1cf; }
+.level { font-weight: 700; }
+.text, .address { margin: 2px 0; overflow-wrap: anywhere; }
+.address { font: 12px/1.4 ui-monospace, Menlo, monospace; }
+.link ul { display: block; margin-top: 6px; padding-left: 18px; list-style: disc; }
+.note { margin: 14px 0 0; font-size: 12px; color: #6a564a; }

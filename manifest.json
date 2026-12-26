@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Suspicious link checker",
+  "version": "0.1.0",
+  "description": "Finds risky links on the page you are viewing and explains why.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Check the links on this page",
+    "default_popup": "popup.html"
+  }
+}
