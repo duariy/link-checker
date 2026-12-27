@@ -33,11 +33,13 @@ Everything runs in your browser. The extension sends nothing anywhere and saves 
 
 Open `test-page.html` in Chrome and click the extension. Every link in the first list should be flagged and none in the second. For a local file, first turn on **Allow access to file URLs** in the extension's details.
 
-## Limits
+## Future improvements
 
-- It uses fixed rules, not a list of known scam sites, so it can miss a bad link or flag a good one.
-- It recognises a short list of well-known names, kept at the top of `checker.js`.
-- It does not check links inside embedded frames.
+The extension doesn't do these yet. I plan to add them:
+
+- Check links against a list of known scam sites. Right now it only uses fixed rules, so it can miss a bad link or flag a good one.
+- Recognise more well-known names. The current list is short and sits at the top of `checker.js`.
+- Check links inside embedded frames.
 
 ## Files
 
